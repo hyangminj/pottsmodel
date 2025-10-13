@@ -77,6 +77,52 @@ Temperature  Magnetization  Energy  Susceptibility  Heat_Capacity  [Binder_Cumul
 python3 plot_potts.py fss_data_q3.txt 3
 ```
 
+## Simulation Results
+
+### 2D Potts Model (q=3)
+
+The 2D q=3 Potts model exhibits a continuous (second-order) phase transition at T_c ≈ 1.005.
+
+#### Binder Cumulant Analysis
+
+![2D Binder Cumulant](binder_crossing_potts_2d.png)
+
+The Binder cumulant U_L = 1 - ⟨M⁴⟩/(3⟨M²⟩²) shows characteristic crossing behavior at the critical temperature for different system sizes (L = 8, 16, 24, 32, 48, 64). The curves converge at T_c, providing a precise method to locate the phase transition. The zoomed view clearly shows the crossing point near T ≈ 1.0-1.1, consistent with the theoretical prediction.
+
+#### Complete FSS Analysis
+
+![2D FSS Complete Analysis](fss_complete_potts_2d.png)
+
+**Top Left - Magnetization (Order Parameter):** Shows the transition from ordered (high M) to disordered (low M) phase. Larger systems exhibit sharper transitions, converging toward a step function at T_c in the thermodynamic limit.
+
+**Top Right - Energy per Spin:** Smooth increase from low-energy ordered state to high-energy disordered state. The continuous nature indicates a second-order phase transition.
+
+**Bottom Left - Magnetic Susceptibility χ:** Sharp peaks near T_c that grow with system size (χ_max ∝ L^(γ/ν)). The peak position shifts toward T_c as L increases, characteristic of finite-size scaling.
+
+**Bottom Right - Heat Capacity C:** Similar behavior to susceptibility, with peaks that sharpen and grow with system size, indicating strong thermal fluctuations at the critical point.
+
+### 3D Potts Model (q=3)
+
+The 3D q=3 Potts model exhibits a first-order (discontinuous) phase transition at T_c ≈ 1.816.
+
+#### Binder Cumulant Analysis
+
+![3D Binder Cumulant](binder_crossing_potts_3d.png)
+
+For first-order transitions, the Binder cumulant still shows crossing behavior, though less sharp than continuous transitions. System sizes L = 4, 6, 8, 10, 12 show curves converging near T ≈ 1.8-2.0. The crossing is broader due to the coexistence of ordered and disordered phases characteristic of first-order transitions.
+
+#### Complete FSS Analysis
+
+![3D FSS Complete Analysis](fss_complete_potts_3d.png)
+
+**Top Left - Magnetization:** Shows steeper drop compared to 2D, characteristic of first-order transitions. Less finite-size dependence in the transition region.
+
+**Top Right - Energy per Spin:** More abrupt change compared to 2D, reflecting the latent heat associated with first-order transitions. Energy curves for different sizes are more separated.
+
+**Bottom Left - Magnetic Susceptibility χ:** Peaks are less pronounced and broader than in 2D continuous transitions. The peak height scaling differs from continuous transitions.
+
+**Bottom Right - Heat Capacity C:** Shows similar behavior to susceptibility, with broader peaks. In first-order transitions, C peaks relate to latent heat fluctuations rather than critical fluctuations.
+
 ## Physics Notes
 
 - **Order Parameter**: Fraction of spins in the majority state
